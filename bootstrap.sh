@@ -6,8 +6,8 @@ set -euo pipefail
 
 setup_disk() {
     local disk="/dev/${1}"
-    local root="${disk}p2"
-    local efi="${disk}p1"
+    local root="${disk}2"
+    local efi="${disk}1"
 
     # Create partition
     wipefs -a "${disk}"
